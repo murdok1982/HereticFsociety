@@ -1,3 +1,11 @@
+<!-- MRDK-README-NOTICE -->
+> **MuRDoK · Aviso comercial** — Licencia detectada: **AGPL-3.0**.  
+> Para licencias comerciales, soporte, despliegue privado o autorización: **gustavolobatoclara@gmail.com** · **+34 744 641 369**.  
+> Fork: la licencia y los derechos del upstream prevalecen; MuRDoK solo licencia sus aportaciones originales.  
+> Este aviso no sustituye la licencia del repositorio ni los derechos de terceros.
+
+---
+
 <div align="center">
 
 # FSOCIETY AI
